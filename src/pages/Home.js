@@ -1,4 +1,4 @@
-﻿import { Container, Typography } from "@mui/material";
+import { Container, Typography } from "@mui/material";
 
 function Home() {
   return (
@@ -10,8 +10,6 @@ function Home() {
       <Typography mt={2}>
         Secure â€¢ Decentralized â€¢ Tamper-proof
       </Typography>
-
-
     </Container>
   );
 }
